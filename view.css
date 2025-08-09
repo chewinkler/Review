@@ -1,0 +1,32 @@
+
+
+
+main{
+    width: 100%;
+    min-height: 100vh;
+   background-color:skyblue; 
+
+    /* position section in the center */
+
+    display: flex;
+   align-items: center;
+ justify-content : center;
+}
+   
+
+section{
+    width: 250px;
+    background-color: palegoldenrod;
+    padding: 0.8rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 5px 5px 5px black;
+    justify-content: center;
+}
+section > img{
+     width: 100%;
+    border-radius: 1rem;
+}
+h1{
+    color: green;
+}
